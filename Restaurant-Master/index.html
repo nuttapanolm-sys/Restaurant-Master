@@ -99,10 +99,27 @@
           <div id="sb-role" style="font-size:0.8rem;color:var(--primary);">Loading...</div>
         </div>
       </div>
+      
       <div style="padding: 20px;">
-        <button onclick="navigate('dashboard')" style="width:100%; padding:10px; margin-bottom:5px; border:none; background:var(--bg2); cursor:pointer; text-align:left;">🏠 หน้าหลัก (Dashboard)</button>
-        <button onclick="navigate('tables')" style="width:100%; padding:10px; margin-bottom:5px; border:none; background:var(--bg2); cursor:pointer; text-align:left;">🍽️ สั่งอาหาร (POS)</button>
-        <button onclick="navigate('kitchen')" style="width:100%; padding:10px; margin-bottom:5px; border:none; background:var(--bg2); cursor:pointer; text-align:left;">🔥 หน้าจอครัว (KDS)</button>
+        <button onclick="navigate('dashboard')" style="width:100%; padding:12px; margin-bottom:8px; border:none; background:var(--bg2); border-radius:8px; cursor:pointer; text-align:left; font-size:15px; transition: 0.2s;">
+          <i class="fa fa-line-chart" style="width:25px; color:var(--primary-dark);"></i> 📈 ภาพรวม (Dashboard)
+        </button>
+
+        <button onclick="navigate('pos')" style="width:100%; padding:12px; margin-bottom:8px; border:none; background:var(--bg2); border-radius:8px; cursor:pointer; text-align:left; font-size:15px; transition: 0.2s;">
+          <i class="fa fa-cutlery" style="width:25px; color:var(--primary-dark);"></i> 🍽️ สั่งอาหาร (POS)
+        </button>
+
+        <button onclick="navigate('cashier')" style="width:100%; padding:12px; margin-bottom:8px; border:none; background:var(--bg2); border-radius:8px; cursor:pointer; text-align:left; font-size:15px; transition: 0.2s;">
+          <i class="fa fa-money" style="width:25px; color:var(--primary-dark);"></i> 💰 แคชเชียร์
+        </button>
+
+        <button onclick="navigate('kitchen')" style="width:100%; padding:12px; margin-bottom:8px; border:none; background:var(--bg2); border-radius:8px; cursor:pointer; text-align:left; font-size:15px; transition: 0.2s;">
+          <i class="fa fa-fire" style="width:25px; color:var(--danger);"></i> 🔥 หน้าจอครัว (KDS)
+        </button>
+
+        <button onclick="navigate('inventory')" style="width:100%; padding:12px; margin-bottom:8px; border:none; background:var(--bg2); border-radius:8px; cursor:pointer; text-align:left; font-size:15px; transition: 0.2s;">
+          <i class="fa fa-cubes" style="width:25px; color:var(--warning);"></i> 📦 จัดการสต๊อก
+        </button>
       </div>
     </div>
     

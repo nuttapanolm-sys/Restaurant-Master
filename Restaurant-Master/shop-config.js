@@ -1,19 +1,18 @@
 // ==========================================
-// ⚙️ SHOP CONFIGURATION (ตั้งค่าร้านค้า)
+// ⚙️ SHOP CONFIGURATION & THEME
 // ==========================================
 const SHOP_CONFIG = {
-  shopName: "👨🏽‍🍳 Restaurant Master",
+  shopName: "👨🏽‍🍳 ครัวแม่ศรี (Restaurant Master)", // อิงตามรูปที่ 1
   theme: {
-    primary:        "#10b981", 
-    primaryLight:   "#d1fae5", 
-    primaryDark:    "#059669", 
-    secondary:      "#34d399",
+    primary:        "#86efac", // Refined Pastel Green (เขียวอ่อนสบายตา)
+    primaryLight:   "#dcfce7", // พื้นหลังอ่อนๆ
+    primaryDark:    "#16a34a", // เขียวเข้มสำหรับปุ่มและตัวอักษร
+    secondary:      "#fef08a", // สีเหลืองอ่อนพาสเทลตัดสลับ
     backgroundUrl:  "https://i.postimg.cc/NfBpgYWN/646290804-26046628381661543-4516490014934707947-n.jpg"
   },
   settings: {
-    vatEnabled: true,
-    vatRate: 7,
-    receiptFooter: "ขอบคุณที่ใช้บริการ 🙏"
+    deliveryMaxRadiusKm: 10, // ระยะทางส่งสูงสุด 10 กม.
+    deliveryFeePerKm: 10     // ค่าส่งกิโลเมตรละ 10 บาท
   }
 };
 
